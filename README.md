@@ -41,7 +41,7 @@ index.html    # Landing page
 
 1. **Clone or Download:**
    ```bash
-   git clone https://github.com/aqeel-sheikh/Xevron.git
+   git clone https://github.com/therizwanbaloch/xevron
    ```
 2. **Open `index.html` in your browser.**
 3. **Customize:**  
@@ -68,9 +68,9 @@ This template is designed to impress potential clients with:
 I'm passionate about building digital experiences that drive results.  
 If you like what you see, let's work together!
 
-- **Portfolio:** [aqeelSheikh](https://aqeelsheikh.netlify.app)
-- **Email:** [sheikhakeelw01@gmail.com](mailto:sheikhakeelw01@gmail.com)
-- **X:** [aqeell_sheikh](https://x.com/aqeell_sheikh)
+- **Portfolio:** [aqeelSheikh](https://therizwanbaloch.vercel.app)
+- **Email:** [sheikhakeelw01@gmail.com](mailto:comraderizwanbaloch@gmail.com)
+- **X:** [aqeell_sheikh](https://x.com/therizwan)
 
 ---
 
